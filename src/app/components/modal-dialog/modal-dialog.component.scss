@@ -1,0 +1,16 @@
+h2[mat-dialog-title] {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #333;
+}
+
+mat-dialog-content p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+mat-dialog-actions {
+  padding: 8px 0;
+  gap: 8px;
+}

@@ -1,0 +1,17 @@
+<div class="page-container">
+  <div class="card">
+    <h1>Angular Material Modal Dialog</h1>
+    <p class="subtitle">A simple example to understand how <code>MatDialog</code> works.</p>
+
+    <button mat-raised-button color="primary" (click)="openModal()">
+      <mat-icon>open_in_new</mat-icon>
+      Open Modal Dialog
+    </button>
+
+    @if (lastResult) {
+      <div class="result-banner" [class.confirmed]="lastResult === 'confirmed'" [class.cancelled]="lastResult === 'cancelled'">
+        You clicked: <strong>{{ lastResult }}</strong>
+      </div>
+    }
+  </div>
+</div>
